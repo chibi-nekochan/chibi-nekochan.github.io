@@ -255,7 +255,7 @@ async function shareResult(state,outcome,shareButton,preparedFile){
   const url=announcementURL();
   try{
     const file=preparedFile ?? await makeImage(outcome);
-    const payload={files:[file],'${text}¥n${url}};
+    const payload = {files: [file], text: text + '\n' + url};
     if(navigator.share && navigator.canShare?.(payload)){
       try{await navigator.share(payload);unlock(context);return;}
       catch(error){if(error.name==='AbortError')return;/* 対応外の場合は手動シェアへ */}
