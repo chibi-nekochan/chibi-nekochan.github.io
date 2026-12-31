@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff5e5">
+<meta name="description" content="ちび猫ちゃんと新年の運だめし。12種類の吉をお届けするにゃ！">
+<title>ちび猫みくじ</title>
+<link rel="canonical" href="https://chibi-nekochan.github.io/omikuji/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="ちび猫ちゃん">
+<meta property="og:url" content="https://chibi-nekochan.github.io/omikuji/">
+<meta property="og:title" content="ちび猫みくじ">
+<meta property="og:description" content="ちび猫ちゃんと新年の運だめし。12種類の吉をお届けするにゃ！">
+<meta property="og:image" content="https://chibi-nekochan.github.io/omikuji/assets/ogp.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1733">
+<meta property="og:image:height" content="908">
+<meta property="og:image:alt" content="雪の神社と巫女姿のちび猫ちゃん">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ちび猫みくじ">
+<meta name="twitter:description" content="ちび猫ちゃんと新年の運だめし。12種類の吉をお届けするにゃ！">
+<meta name="twitter:image" content="https://chibi-nekochan.github.io/omikuji/assets/ogp.jpg">
+<meta name="twitter:image:alt" content="雪の神社と巫女姿のちび猫ちゃん">
+<link rel="stylesheet" href="./style.css">
+<script>
+  if (location.protocol === 'https:' && location.hostname === 'chibi-nekochan.github.io') {
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-Q8THE7SG44');
+
+    const googleTag = document.createElement('script');
+    googleTag.async = true;
+    googleTag.src = 'https://www.googletagmanager.com/gtag/js?id=G-Q8THE7SG44';
+    document.head.append(googleTag);
+  }
+</script>
+</head>
+<body>
+<main id="app" aria-live="polite" aria-atomic="false"></main>
+<button id="sound-toggle" class="sound-toggle floating" type="button" aria-label="動画の音声" aria-pressed="false"><span id="sound-icon" aria-hidden="true">🔇</span><span id="sound-label">音声 OFF</span></button>
+<button id="dev-launch" class="dev-launch" type="button" hidden>開発</button>
+<dialog id="dev-dialog" aria-labelledby="dev-heading">
+  <div class="dialog-content" id="dev-content"></div>
+</dialog>
+<dialog id="share-dialog" aria-labelledby="share-heading">
+  <div class="dialog-content">
+    <h2 id="share-heading">結果をシェア</h2>
+    <img id="share-preview" alt="シェアする結果画像">
+    <p class="muted">画像を保存し、SNSで告知URLと一緒に添付してください。</p>
+    <a id="save-image" class="button secondary" download="mikuji-result.png">結果画像を保存</a>
+    <button id="open-x" class="button" disabled>SNS（X）でシェア</button>
+    <button id="close-share" class="text-button">閉じる</button>
+    <p class="micro">仮版：SNSの投稿画面を開くとシェア済みとして記録します。</p>
+  </div>
+</dialog>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
