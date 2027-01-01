@@ -1,0 +1,97 @@
+/* Seasonal feature in the PLAY section. */
+.shrine-event {
+  padding-block: clamp(18px, 4vw, 44px) 0;
+  scroll-margin-top: 16px;
+}
+.shrine-stage {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  align-items: center;
+  min-height: 340px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #eecfc0;
+  border-radius: 36px 36px 26px 26px;
+  background: radial-gradient(ellipse at 87% 15%, #ffe3df, transparent 58%), #fff4e5;
+  box-shadow: 0 12px 32px #78423212;
+}
+.shrine-art {
+  position: relative;
+  align-self: stretch;
+  overflow: hidden;
+  min-height: 340px;
+}
+.shrine-art img {
+  position: absolute;
+  width: 100%;
+  height: 119%;
+  top: -19%;
+  object-fit: cover;
+  object-position: center 70%;
+}
+.shrine-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 80%, #fff4e5);
+  pointer-events: none;
+}
+.shrine-copy {
+  position: relative;
+  z-index: 1;
+  padding: clamp(22px, 4vw, 52px);
+  text-align: center;
+  color: #683634;
+}
+.shrine-season {
+  margin: 0;
+  color: #934437;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+.shrine-copy h2 { margin: 8px 0; }
+.shrine-logo { display: block; width: min(100%, 380px); height: auto; margin: auto; }
+.shrine-invite {
+  width: fit-content;
+  margin: 0 auto 17px;
+  padding: 7px 14px;
+  border: 1px solid #efcfc2;
+  border-radius: 20px;
+  background: #fffaf3;
+  font-weight: 650;
+}
+.shrine-cta {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .65em;
+  min-height: 48px;
+  padding: 8px 23px;
+  border-radius: 99px;
+  background: #9a3548;
+  color: #fff;
+  box-shadow: 0 4px 0 #702838;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .18s ease, background-color .18s ease;
+}
+.shrine-cta:hover { background: #842c3b; transform: translateY(-2px); }
+.shrine-cta:active { transform: translateY(2px); }
+.shrine-cta:focus-visible { outline: 2px solid #702838; outline-offset: 6px; }
+.shrine-sparkle { position: absolute; color: #9b632e; pointer-events: none; }
+.shrine-sparkle-left { left: 8%; top: 22%; }
+.shrine-sparkle-right { right: 9%; bottom: 29%; }
+@media (max-width: 620px) {
+  .shrine-stage { grid-template-columns: 1fr; border-radius: 22px; }
+  .shrine-art { min-height: 0; height: clamp(210px, 62vw, 300px); }
+  .shrine-art img { top: 0; height: 100%; object-position: center 55%; }
+  .shrine-art::after { background: linear-gradient(180deg, transparent 83%, #fff4e5); }
+  .shrine-copy { padding: 12px 14px 23px; }
+  .shrine-logo { width: min(85%, 290px); }
+  .shrine-invite { font-size: .92rem; margin-bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shrine-cta { transition: none; }
+  .shrine-cta:hover, .shrine-cta:active { transform: none; }
+}
