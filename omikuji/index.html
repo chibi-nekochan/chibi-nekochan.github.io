@@ -37,9 +37,14 @@
     document.head.append(googleTag);
   }
 </script>
+<style>
+.site-return { padding: 0 16px 24px; text-align: center; }
+.site-return a { display: inline-block; padding: 10px 12px; }
+</style>
 </head>
 <body>
 <main id="app" aria-live="polite" aria-atomic="false"></main>
+<footer class="site-return"><a href="/">ちび猫ちゃん公式サイトへ</a></footer>
 <button id="sound-toggle" class="sound-toggle floating" type="button" aria-label="動画の音声" aria-pressed="false"><span id="sound-icon" aria-hidden="true">🔇</span><span id="sound-label">音声 OFF</span></button>
 <button id="dev-launch" class="dev-launch" type="button" hidden>開発</button>
 <dialog id="dev-dialog" aria-labelledby="dev-heading">
